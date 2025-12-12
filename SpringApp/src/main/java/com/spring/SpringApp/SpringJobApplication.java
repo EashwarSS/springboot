@@ -1,0 +1,15 @@
+package com.spring.SpringApp;
+
+import org.springframework.boot.SpringApplication;
+
+import org.springframework.boot.autoconfigure.SpringBootApplication;
+
+    @SpringBootApplication
+    public class SpringJobApplication {
+
+        public static void main(String[] args) {
+            SpringApplication.run(SpringJobApplication.class, args);
+        }
+
+    }
+
