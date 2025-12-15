@@ -33,5 +33,17 @@ public class SpringDataJpaExApplication {
         repo.save(s1);
         repo.save(s2);
         repo.save(s3);
+
+        // System.out.println(repo.findAll());
+
+//	Optional<Student> s= repo.findById(103);
+//	System.out.println(s.orElse(new Student()));
+
+//	System.out.println(repo.findByName("Eashwar"));
+//	System.out.println(repo.findByMarks(80));
+//        repo.deleteAll();
+          //repo.delete(s2);
+          //System.out.println(repo.save(s2));
+//        System.out.println(repo.findByMarksGreaterThan(72));
     }
 }
